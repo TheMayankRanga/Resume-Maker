@@ -5,6 +5,16 @@ import Link from 'next/link';
 export const metadata: Metadata = {
   title: 'ResumeForge — Build a Resume That Fits the Job',
   description: 'Build an ATS-friendly resume, tailor it to a job, and download a professional PDF.',
+  openGraph: {
+    title: 'ResumeForge — Build a Resume That Fits the Job',
+    description: 'Create an ATS-friendly resume, tailor it to a job description, and export a professional PDF.',
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary',
+    title: 'ResumeForge — Build a Resume That Fits the Job',
+    description: 'Create an ATS-friendly resume, tailor it to a job description, and export a professional PDF.',
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
