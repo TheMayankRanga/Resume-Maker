@@ -1,0 +1,3 @@
+import type { Metadata } from 'next';
+export const metadata: Metadata = { title: 'Terms · ResumeForge', description: 'Terms for using ResumeForge.' };
+export default function Terms(){return <main className="page-wrap"><div className="eyebrow">Legal</div><h1>Terms</h1><p>ResumeForge is provided as a tool to help you prepare application materials. You are responsible for reviewing all content before sending it and for ensuring it is accurate.</p><h2>Acceptable use</h2><p>Use ResumeForge lawfully and do not submit content you do not have permission to use. We make no guarantees about hiring outcomes.</p><h2>Availability</h2><p>We may change or improve the service over time. These terms may be updated as the product evolves.</p></main>}
