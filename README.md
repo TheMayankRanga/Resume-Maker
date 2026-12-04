@@ -2,7 +2,7 @@
 
 > Build a resume that fits the job.
 
-**Live Demo:** `[INSERT CURRENT DEPLOYED URL]`
+**Live Demo:** [https://resumeforge-theta-rust.vercel.app](https://resumeforge-theta-rust.vercel.app)
 
 ## Overview
 
